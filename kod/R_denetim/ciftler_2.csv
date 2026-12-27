@@ -1,0 +1,13 @@
+"n";"dogru";"ipucu";"beklenen";"kabul";"ret_asamasi"
+2;"00";"bos";TRUE;TRUE;0
+2;"00";"1";FALSE;FALSE;1
+2;"00";"2";FALSE;FALSE;1
+2;"10";"bos";FALSE;FALSE;3
+2;"10";"1";TRUE;TRUE;0
+2;"10";"2";FALSE;FALSE;1
+2;"01";"bos";FALSE;FALSE;3
+2;"01";"1";TRUE;TRUE;0
+2;"01";"2";FALSE;FALSE;1
+2;"11";"bos";FALSE;FALSE;2
+2;"11";"1";FALSE;FALSE;1
+2;"11";"2";TRUE;TRUE;0

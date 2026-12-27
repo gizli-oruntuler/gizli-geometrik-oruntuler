@@ -1,0 +1,4 @@
+Rscript Denetim.R komutunu yazılabilir bir klasörde çalıştırın. Yeni klasör her seferinde ayrı oluşturulur. Ek paket gerekmez.
+ciftler dosyalarında dogru sütununu metin olarak açın (baştaki sıfırlar önemlidir). 0 beyaz, 1 siyah. bos = boş ipucu. TRUE doğru, FALSE yanlış. ret_asamasi 0 kabul, 1–3 tüm seçeneklerin tükendiği ilk aşamadır. Bunlar uygulamanın kısa yol etiketlerinden farklı olabilir.
+aktarim dosyasında her satır bir boyut ve alt gruptur. Aynı desen farklı gruplarda ayrı sayılır. Serbest tarama değişmezlik koşulunu kaldırır. NA o boyutta tarama yapılmadığını belirtir. Açık uyum sağlanmadığında ihlal sayımına girilmez.
+Kararlar soyut kart modeli içindir. Öğrenci ölçümü içermez. Kaynak https://arxiv.org/abs/2106.14020 bölüm 3.
