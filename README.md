@@ -4,7 +4,7 @@ Gizli bir desenin, desen gösterilmeden doğrulanması için kart tabanlı bir s
 
 TÜBİTAK 2204-A Lise Öğrencileri Araştırma Projeleri · Matematik · Algoritma Tasarımı ve Uygulamaları
 
-Proje sitesi (tanıtım videosu, hesaplayıcı ve motif galerisi): https://claude.ai/artifact/N6x4HVwx8VBBfGtMiLb5o4
+Proje sitesi (tanıtım videosu, hesaplayıcı ve motif galerisi): https://gizli-oruntuler.github.io
 
 ## Klasörler
 
