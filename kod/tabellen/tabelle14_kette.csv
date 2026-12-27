@@ -1,0 +1,7 @@
+Muster,Schritt,S_vorher,S_nachher,Delta_I_bit,K_A_vorher,K_A_nachher,Delta_K_A
+Beispiel A (5x5),C1->D1,5,1,2.322,78,58,20
+Beispiel A (5x5),D1->D2,1,1,0.0,58,46,12
+Beispiel A (5x5),D2->D4,1,1,0.0,46,40,6
+7x7-Muster (D4-Maske 582),C1->D1,44,4,3.459,134,92,42
+7x7-Muster (D4-Maske 582),D1->D2,4,2,1.0,92,68,24
+7x7-Muster (D4-Maske 582),D2->D4,2,2,0.0,68,56,12
